@@ -44,6 +44,26 @@
   "updated_at": "2026-11-27T15:07:23.506937+00:00"
  },
  {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-11-28T17:20:44.070695+00:00",
+  "description": null,
+  "founded": "2022",
+  "id": "22c394ab-ce9e-4603-b7b0-d7f0747e8c6d",
+  "kana": "オールド ノット",
+  "links": {
+   "instagram": "https://www.instagram.com/teamoldnot"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/7d63198a-bcf3-4eb8-b9d8-8f2e1e419594.webp",
+  "manager": null,
+  "name": "OLD NOT",
+  "region": "ウズベキスタン",
+  "slug": "not",
+  "status": "active",
+  "tag": "NOT",
+  "updated_at": "2026-11-28T17:20:44.070695+00:00"
+ },
+ {
   "achievements": [
    "PUBG Mobile Global Open 2026 Season 1 MENA Finals - 優勝"
   ],
@@ -68,12 +88,53 @@
  },
  {
   "achievements": [],
+  "coach": "Bamb1ni",
+  "created_at": "2026-11-28T17:30:09.914534+00:00",
+  "description": null,
+  "founded": "2024",
+  "id": "3645fac1-cbf7-4ba1-b90d-d322b1364a29",
+  "kana": "ボアーズ ゲーミング",
+  "links": {
+   "instagram": "https://www.instagram.com/boars.gaming"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/05e96ee6-8ce3-43be-b988-6f546e6f1635.webp",
+  "manager": null,
+  "name": "Boars Gaming",
+  "region": "ヨーロッパ",
+  "slug": "boars",
+  "status": "active",
+  "tag": "BOARS",
+  "updated_at": "2026-11-28T17:30:09.914534+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": "Dev1ce",
+  "created_at": "2026-11-28T17:18:25.546789+00:00",
+  "description": null,
+  "founded": "2023",
+  "id": "373bdfe1-5c85-4cc4-bae5-6bcdaa104013",
+  "kana": "ホーラ イースポーツ",
+  "links": {
+   "instagram": "https://www.instagram.com/horaaesports",
+   "youtube": "https://www.youtube.com/@HoraaEsportsOfficial/videos"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/d4e1fa95-f80b-4c29-863f-0f98d69c8552.webp",
+  "manager": null,
+  "name": "Horaa Esports",
+  "region": "ネパール",
+  "slug": "horaa",
+  "status": "active",
+  "tag": "HORAA",
+  "updated_at": "2026-11-28T17:18:25.546789+00:00"
+ },
+ {
+  "achievements": [],
   "coach": null,
   "created_at": "2026-11-25T08:42:16.907311+00:00",
   "description": null,
   "founded": "2025",
   "id": "447aa3d0-f3ed-467e-942a-f4705fc1ce3b",
-  "kana": "めいきんぐ ざ ろーど",
+  "kana": "メイキング ザ ロード",
   "links": {
    "x": "https://x.com/MTR_GAMING_ESP"
   },
@@ -84,7 +145,7 @@
   "slug": "mtr",
   "status": "active",
   "tag": "MTR",
-  "updated_at": "2026-11-25T08:42:16.907311+00:00"
+  "updated_at": "2026-11-28T17:18:56.83393+00:00"
  },
  {
   "achievements": [],
@@ -130,6 +191,26 @@
   "status": "active",
   "tag": "A7",
   "updated_at": "2026-11-23T15:19:21.160253+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-11-28T17:24:33.003901+00:00",
+  "description": null,
+  "founded": "2021",
+  "id": "68d7530d-2de5-4073-aa6c-87a0b3d51a92",
+  "kana": "ウェイボ ゲーミング",
+  "links": {
+   "website": "https://weibo.com/u/6552683861"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/03fb370f-6b91-42fa-acca-981e751c850b.webp",
+  "manager": null,
+  "name": "Weibo Gaming",
+  "region": "中国",
+  "slug": "weibo",
+  "status": "active",
+  "tag": "WBG",
+  "updated_at": "2026-11-28T17:24:33.003901+00:00"
  },
  {
   "achievements": [],
@@ -217,6 +298,29 @@
   "status": "active",
   "tag": "EA",
   "updated_at": "2026-11-22T16:58:51.35417+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": "Bigfafa",
+  "created_at": "2026-11-28T17:28:05.593635+00:00",
+  "description": null,
+  "founded": "2024",
+  "id": "94e82989-24f6-4c08-a3e3-3f38fae8727e",
+  "kana": "キウム ディーアールエックス",
+  "links": {
+   "instagram": "https://www.instagram.com/drx.pubgm/",
+   "website": "https://www.drx.gg/",
+   "x": "https://x.com/DRX_CHALLENGE",
+   "youtube": "https://www.youtube.com/@DRXPUBGM"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/40cf0b93-8b79-45a3-8939-eb861d909753.webp",
+  "manager": null,
+  "name": "Kiwoom DRX",
+  "region": "韓国",
+  "slug": "krx",
+  "status": "active",
+  "tag": "KRX",
+  "updated_at": "2026-11-28T17:28:05.593635+00:00"
  },
  {
   "achievements": [],
