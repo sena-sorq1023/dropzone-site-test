@@ -1,6 +1,31 @@
 [
  {
   "achievements": [
+   "PUBG Mobile Japan League Season 6 Phase 1 - 優勝"
+  ],
+  "coach": "Aoshi",
+  "created_at": "2026-11-29T16:59:48.020869+00:00",
+  "description": null,
+  "founded": "2021",
+  "id": "0cfa7682-da93-4eee-a695-37a61e947d13",
+  "kana": "ドープネス",
+  "links": {
+   "instagram": "https://www.instagram.com/dopeness_2021",
+   "website": "https://www.dopeness.jp/",
+   "x": "https://x.com/dopeness2021",
+   "youtube": "https://www.youtube.com/@dopeness2021/videos"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/6f16e75d-d36d-408e-b112-68df11800802.webp",
+  "manager": "Lucy、Tochiji",
+  "name": "DOPENESS",
+  "region": "日本",
+  "slug": "dne",
+  "status": "active",
+  "tag": "DNE",
+  "updated_at": "2026-11-29T16:59:48.020869+00:00"
+ },
+ {
+  "achievements": [
    "PUBG Mobile World Cup 2026 - 優勝",
    "PUBG Mobile Global Open 2026 Season 2 Türkiye Finals - 優勝"
   ],
@@ -62,6 +87,27 @@
   "status": "active",
   "tag": "NOT",
   "updated_at": "2026-11-28T17:20:44.070695+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": "Cleon",
+  "created_at": "2026-11-29T16:34:16.444429+00:00",
+  "description": null,
+  "founded": "2018",
+  "id": "2856e87e-3742-4bd8-8813-f85fbcd95bd4",
+  "kana": "ビゲトロン バイ バイタリティ",
+  "links": {
+   "instagram": "https://www.instagram.com/bigetronesports",
+   "website": "https://bigetron.gg/"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/11faddab-6103-40d3-9de9-4a1fe958bacb.webp",
+  "manager": null,
+  "name": "Bigetron by Vitality",
+  "region": "インドネシア",
+  "slug": "bigetron",
+  "status": "active",
+  "tag": "BTR",
+  "updated_at": "2026-11-29T16:34:16.444429+00:00"
  },
  {
   "achievements": [
@@ -130,6 +176,26 @@
  {
   "achievements": [],
   "coach": null,
+  "created_at": "2026-11-29T16:39:25.424335+00:00",
+  "description": null,
+  "founded": "2018",
+  "id": "3a7a90da-8436-43f1-a991-2361f0d42784",
+  "kana": "トレインド トゥー キル",
+  "links": {
+   "instagram": "https://www.instagram.com/t2kesports__"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/ef52443c-e79e-4e33-99e1-c2cd07f122a3.webp",
+  "manager": null,
+  "name": "Trained to Kill",
+  "region": "ネパール",
+  "slug": "t2k",
+  "status": "active",
+  "tag": "T2K",
+  "updated_at": "2026-11-29T16:39:25.424335+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
   "created_at": "2026-11-25T08:42:16.907311+00:00",
   "description": null,
   "founded": "2025",
@@ -191,6 +257,26 @@
   "status": "active",
   "tag": "A7",
   "updated_at": "2026-11-23T15:19:21.160253+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": "Starzh",
+  "created_at": "2026-11-29T16:28:43.136896+00:00",
+  "description": null,
+  "founded": "2019",
+  "id": "65559994-a634-4567-87ac-034e3f11be24",
+  "kana": "アールエイト イースポーツ",
+  "links": {
+   "instagram": "https://www.instagram.com/r8xesports"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/6ae66a16-0dc3-46c9-9303-54a872a81825.webp",
+  "manager": null,
+  "name": "R8 Esports",
+  "region": "サウジアラビア",
+  "slug": "r8",
+  "status": "active",
+  "tag": "R8",
+  "updated_at": "2026-11-29T16:28:43.136896+00:00"
  },
  {
   "achievements": [],
@@ -344,6 +430,26 @@
  },
  {
   "achievements": [],
+  "coach": "Mert",
+  "created_at": "2026-11-29T16:37:27.802377+00:00",
+  "description": null,
+  "founded": "2026",
+  "id": "9a02e750-fe5b-4289-b8c6-e7287ea0ce10",
+  "kana": "セリボン イースポーツ",
+  "links": {
+   "instagram": "https://www.instagram.com/selibonesports"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/1935767d-04e5-418f-99c7-f3d561df4be5.webp",
+  "manager": null,
+  "name": "Selibon Esports",
+  "region": "トルコ",
+  "slug": "selibon",
+  "status": "active",
+  "tag": "Selibon",
+  "updated_at": "2026-11-29T16:37:27.802377+00:00"
+ },
+ {
+  "achievements": [],
   "coach": null,
   "created_at": "2026-11-23T15:21:08.220331+00:00",
   "description": null,
@@ -363,26 +469,30 @@
   "updated_at": "2026-11-23T15:22:13.078865+00:00"
  },
  {
-  "achievements": [],
-  "coach": null,
+  "achievements": [
+   "PUBG Mobile Japan League Season 5 Phase 2 - 2位",
+   "PUBG Mobile Japan League Season 6 Phase 1 - 4位",
+   "PUBG Mobile Japan League Season 6 Phase 2 - 2位"
+  ],
+  "coach": "Razzy",
   "created_at": "2026-11-19T17:53:03.22368+00:00",
   "description": null,
   "founded": "2025",
   "id": "addbed54-cee8-433f-bb60-c89adea1c582",
-  "kana": null,
+  "kana": "リイグナイト",
   "links": {
    "instagram": "https://www.instagram.com/reignite_ent",
    "x": "https://x.com/ReigniteJP",
    "youtube": "https://www.youtube.com/channel/UCclJj-dtXX0-uIpFl3gGBHA"
   },
   "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/8476d402-c3ed-4fab-bc85-d8e16aa4f146.webp",
-  "manager": null,
+  "manager": "HARUTARO",
   "name": "REIGNITE",
   "region": "日本",
-  "slug": "reignite",
+  "slug": "rig",
   "status": "active",
   "tag": "RIG",
-  "updated_at": "2026-11-19T17:53:03.22368+00:00"
+  "updated_at": "2026-11-29T17:49:48.094767+00:00"
  },
  {
   "achievements": [
@@ -447,8 +557,8 @@
   "region": "トルコ",
   "slug": "brx",
   "status": "active",
-  "tag": "BRX",
-  "updated_at": "2026-11-27T16:20:16.243621+00:00"
+  "tag": "BM",
+  "updated_at": "2026-11-29T16:29:08.766409+00:00"
  },
  {
   "achievements": [],
@@ -469,6 +579,27 @@
   "status": "active",
   "tag": "FCN",
   "updated_at": "2026-11-23T15:43:06.629558+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-11-29T16:31:09.332634+00:00",
+  "description": null,
+  "founded": "2021",
+  "id": "bf2062a5-cb70-4c14-bf0d-5094574c315b",
+  "kana": "ジーケイ イースポーツ",
+  "links": {
+   "instagram": "https://www.instagram.com/geekay.pubgm",
+   "x": "https://x.com/Geekay_Esports"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/3eb872eb-55ba-4448-8d21-64cd13079071.webp",
+  "manager": null,
+  "name": "Geekay Esports",
+  "region": "サウジアラビア",
+  "slug": "geekay",
+  "status": "active",
+  "tag": "GEEK",
+  "updated_at": "2026-11-29T16:31:09.332634+00:00"
  },
  {
   "achievements": [],
@@ -510,6 +641,29 @@
   "status": "active",
   "tag": "NGX",
   "updated_at": "2026-11-27T15:37:24.707058+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": "YD",
+  "created_at": "2026-11-29T16:42:25.73508+00:00",
+  "description": null,
+  "founded": "2021",
+  "id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "kana": "ディープラス キア",
+  "links": {
+   "instagram": "https://www.instagram.com/dpluskia.esports",
+   "website": "https://dpluskia.gg/",
+   "x": "https://x.com/DplusKIAEsports",
+   "youtube": "https://www.youtube.com/@DplusKiaesports/videos"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/f6802277-301f-42a4-bacd-141f1419b544.webp",
+  "manager": null,
+  "name": "Dplus KIA",
+  "region": "韓国",
+  "slug": "dk",
+  "status": "active",
+  "tag": "DK",
+  "updated_at": "2026-11-29T16:42:25.73508+00:00"
  },
  {
   "achievements": [],
@@ -696,6 +850,26 @@
   "status": "active",
   "tag": "SOUL",
   "updated_at": "2026-11-27T15:19:51.842747+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-11-29T16:35:44.382401+00:00",
+  "description": null,
+  "founded": "2026",
+  "id": "fb4294b2-efa3-41c5-8423-63738e3a4099",
+  "kana": "バフ イースポーツ",
+  "links": {
+   "instagram": "https://www.instagram.com/bufesports"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-11/f75fb724-8cd6-48d1-b821-1f94a1f603c5.webp",
+  "manager": null,
+  "name": "BUF Esports",
+  "region": "トルコ",
+  "slug": "buf",
+  "status": "active",
+  "tag": "BUF",
+  "updated_at": "2026-11-29T16:35:44.382401+00:00"
  },
  {
   "achievements": [

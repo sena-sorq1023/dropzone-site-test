@@ -19,6 +19,22 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-29T17:07:37.698969+00:00",
+  "full_ign": "AG・FlowerH",
+  "id": "10341dd8-ea4f-4abf-bd95-bf4b6f8a2fb4",
+  "ign": "FlowerH",
+  "kana": "フラワーエイチ",
+  "links": {},
+  "nationality": "中国",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/fa267dcb-b44f-4d77-8bd9-8c75b301c246.webp",
+  "real_name": "陈玉萌",
+  "role": null,
+  "slug": "flowerh",
+  "team_id": "feaa6e70-c426-4a98-90dc-6bd03c786820",
+  "updated_at": "2026-11-29T17:07:37.698969+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T17:47:58.663182+00:00",
   "full_ign": "WOL・SLONIK",
   "id": "17f824e1-dc5c-4782-83ad-303ff1a07747",
@@ -146,6 +162,46 @@
   "slug": "lmntrixxx",
   "team_id": "815989b8-1c04-421c-b3af-1eab89003904",
   "updated_at": "2026-11-21T17:46:29.185886+00:00"
+ },
+ {
+  "bio": "PUBG Mobile Japan League Season 6 Phase 1では93キルという圧倒的なキル数で個人賞モストキル賞を獲得。",
+  "created_at": "2026-11-29T17:52:30.366058+00:00",
+  "full_ign": "DNE・KenG",
+  "id": "2c779b04-0f1d-4af3-ab18-d8cf9168dc79",
+  "ign": "KenG",
+  "kana": "ケンジー",
+  "links": {
+   "instagram": "https://www.instagram.com/keng.pubgm/?hl=ja",
+   "x": "https://x.com/Style_KenG",
+   "youtube": "https://www.youtube.com/channel/UCOrjRql5TaX_jYnO9dZ1aKQ"
+  },
+  "nationality": "日本",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/68111ced-137f-492b-9398-5ed1c6a9f072.webp",
+  "real_name": null,
+  "role": null,
+  "slug": "keng",
+  "team_id": "0cfa7682-da93-4eee-a695-37a61e947d13",
+  "updated_at": "2026-11-29T17:59:08.497992+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-29T17:29:47.162013+00:00",
+  "full_ign": "SOUL・NakuL",
+  "id": "3f5dd5b3-bb30-4dbc-b480-5c839267d931",
+  "ign": "NakuL",
+  "kana": "ナクル",
+  "links": {
+   "instagram": "https://www.instagram.com/ig.nakul777",
+   "x": "https://x.com/SouLNakuL07",
+   "youtube": "https://www.youtube.com/@SouLNakuL/videos"
+  },
+  "nationality": "インド",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/c17e7002-91d3-4ea0-b7d6-7204665bc138.webp",
+  "real_name": "Nakul Sharma",
+  "role": "IGL",
+  "slug": "nakul",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "updated_at": "2026-11-29T17:29:47.162013+00:00"
  },
  {
   "bio": null,
@@ -331,6 +387,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-29T17:31:50.530507+00:00",
+  "full_ign": "SOUL・Goblin",
+  "id": "7ffeee34-3cca-4d22-9b5f-b6a34a36fe4a",
+  "ign": "Goblin",
+  "kana": "ゴブリン",
+  "links": {
+   "instagram": "https://www.instagram.com/goblinn_64",
+   "youtube": "https://www.youtube.com/channel/UCfbS6xFS5pKesagI6xIQOyw"
+  },
+  "nationality": "インド",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/ab4369c6-5561-4fd9-a66c-47d6cc5290b7.webp",
+  "real_name": "Harsh Paudwal",
+  "role": "Fragger",
+  "slug": "goblin",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "updated_at": "2026-11-29T17:31:50.530507+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T17:44:45.017056+00:00",
   "full_ign": "WOL・NCSSRY",
   "id": "7fffc2cb-6dab-4c2d-99b5-2353871cccba",
@@ -367,6 +442,26 @@
   "slug": "xzy",
   "team_id": "da3ac03d-bd36-4269-9f55-9a8a8f673a92",
   "updated_at": "2026-11-21T14:39:34.445115+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-29T17:36:06.696931+00:00",
+  "full_ign": "SOUL・Jokerr",
+  "id": "87e56f5a-9a4d-43c3-8b0d-497f48caf5e1",
+  "ign": "Jokerr",
+  "kana": "ジョーカー",
+  "links": {
+   "instagram": "https://www.instagram.com/jokerr.09",
+   "x": "https://x.com/Jokerr09_",
+   "youtube": "https://www.youtube.com/@SOULJOKER9/videos"
+  },
+  "nationality": "インド",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/6bfdffc5-074e-4275-afb1-1693aa736d0c.webp",
+  "real_name": "Khush Singh",
+  "role": "Support",
+  "slug": "jokerr",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "updated_at": "2026-11-29T17:36:06.696931+00:00"
  },
  {
   "bio": null,
@@ -503,6 +598,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-29T17:34:18.027302+00:00",
+  "full_ign": "SOUL・LEGIT",
+  "id": "d1343bc9-04fd-4aa5-b67b-275e59418ca4",
+  "ign": "LEGIT",
+  "kana": "レジット",
+  "links": {
+   "instagram": "https://www.instagram.com/ig_legit17",
+   "youtube": "https://www.youtube.com/@legitbgmi2591"
+  },
+  "nationality": "インド",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/551c43f9-ccbf-4368-8317-68242fec74c8.webp",
+  "real_name": "Yash Choudhary",
+  "role": "Assaulter",
+  "slug": "legit",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "updated_at": "2026-11-29T17:34:18.027302+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T17:54:04.677913+00:00",
   "full_ign": "ULF・Scarface",
   "id": "d851b188-ce66-41c2-b707-91c1488592b3",
@@ -555,6 +669,25 @@
   "slug": "baton",
   "team_id": "815989b8-1c04-421c-b3af-1eab89003904",
   "updated_at": "2026-11-21T17:49:41.809852+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-29T17:37:52.521227+00:00",
+  "full_ign": "SOUL・Thunder",
+  "id": "df455c81-0ed3-4cf5-bdce-1fdb83a1b794",
+  "ign": "Thunder",
+  "kana": "サンダー",
+  "links": {
+   "instagram": "https://www.instagram.com/ig.thunderrrr",
+   "youtube": "https://www.youtube.com/@iQOOSouLThuNDER1"
+  },
+  "nationality": "インド",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/e9ee9d76-da02-4d2e-be62-15f84e1ac3c7.webp",
+  "real_name": "Aaryaman Seth",
+  "role": "Assaulter",
+  "slug": "thunder",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "updated_at": "2026-11-29T17:37:52.521227+00:00"
  },
  {
   "bio": null,

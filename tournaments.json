@@ -378,10 +378,23 @@
   "slug": "pmgc2026",
   "start_date": "2026-11-26",
   "status": "upcoming",
-  "streams": [],
+  "streams": [
+   {
+    "label": "The Gauntlet - DAY1",
+    "url": "https://www.youtube.com/live/pLbngQS0U94"
+   },
+   {
+    "label": "The Gauntlet - DAY2",
+    "url": "https://www.youtube.com/live/gTWQz2ghgrs"
+   },
+   {
+    "label": "Group Green - DAY1",
+    "url": "https://www.youtube.com/live/cW3qagBiGSQ"
+   }
+  ],
   "team_count": "39",
   "tier": "1",
-  "updated_at": "2026-11-21T16:37:52.570183+00:00"
+  "updated_at": "2026-11-29T17:16:14.150561+00:00"
  },
  {
   "created_at": "2026-11-10T15:55:17.600832+00:00",
