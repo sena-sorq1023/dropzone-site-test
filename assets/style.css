@@ -188,6 +188,9 @@ tr.up td{background:#EAF5EE}
 .ft nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 .ft a{color:#C6CAD2}.ft a:hover{color:#fff}
 .ft .logo{font-size:22px;color:#fff}
+.ft-sns{display:flex;gap:10px}
+.ft-sns a{width:42px;height:42px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #3A3E47;border-radius:50%;color:#C6CAD2}
+.ft-sns a:hover{color:#fff;border-color:#fff;text-decoration:none}
 .ft-note,.ft-copy{margin:0}
 
 @media (max-width:720px){
