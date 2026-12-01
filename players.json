@@ -71,6 +71,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-30T15:13:33.167603+00:00",
+  "full_ign": null,
+  "id": "1a51b200-8c37-4967-8009-15b06601a5bc",
+  "ign": "OZISAN",
+  "kana": "オジサン",
+  "links": {
+   "x": "https://x.com/SLZOZISAN",
+   "youtube": "https://www.youtube.com/channel/UCeYEdAMUK6k32aGJ7WXJb-A"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "ozisan",
+  "team_id": null,
+  "updated_at": "2026-11-30T15:13:33.167603+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-23T15:37:12.360026+00:00",
   "full_ign": "FURIA・Higorzd",
   "id": "1d8427a1-d70e-4a8c-bcbb-3d3ad8740360",
@@ -176,12 +195,31 @@
    "youtube": "https://www.youtube.com/channel/UCOrjRql5TaX_jYnO9dZ1aKQ"
   },
   "nationality": "日本",
-  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/68111ced-137f-492b-9398-5ed1c6a9f072.webp",
+  "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "keng",
   "team_id": "0cfa7682-da93-4eee-a695-37a61e947d13",
-  "updated_at": "2026-11-29T17:59:08.497992+00:00"
+  "updated_at": "2026-11-30T14:45:50.828804+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-30T15:00:41.097911+00:00",
+  "full_ign": "RIG・Taikizzz",
+  "id": "3c1740a0-3d90-439b-a854-fa1121fed176",
+  "ign": "Taiki",
+  "kana": "タイキ",
+  "links": {
+   "x": "https://x.com/kgaiaku",
+   "youtube": "https://www.youtube.com/@venttp"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "taiki",
+  "team_id": "addbed54-cee8-433f-bb60-c89adea1c582",
+  "updated_at": "2026-11-30T15:00:41.097911+00:00"
  },
  {
   "bio": null,
@@ -202,6 +240,24 @@
   "slug": "nakul",
   "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
   "updated_at": "2026-11-29T17:29:47.162013+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-01T04:53:16.786385+00:00",
+  "full_ign": "FCN・MILK25",
+  "id": "47d56855-941b-4698-9c42-947c36e4687a",
+  "ign": "MILK",
+  "kana": "ミルク",
+  "links": {
+   "x": "https://x.com/txginser__"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "milk",
+  "team_id": "ba08dccf-0e29-4340-bd78-34d123847f21",
+  "updated_at": "2026-12-01T04:53:16.786385+00:00"
  },
  {
   "bio": null,
@@ -258,6 +314,26 @@
   "slug": "zyol",
   "team_id": "aee82507-3eba-4575-9745-da493b4bc21d",
   "updated_at": "2026-11-21T17:24:57.666568+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-30T15:10:36.699505+00:00",
+  "full_ign": null,
+  "id": "5d82a980-ea60-486f-88fc-84f44b5f0eaf",
+  "ign": "Apollo",
+  "kana": "アポロ",
+  "links": {
+   "instagram": "https://www.instagram.com/rc_apollo16",
+   "x": "https://x.com/pubgm_Apollo",
+   "youtube": "https://www.youtube.com/channel/UCxrB_Boa5xi9Z-jWoE4ECxQ"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "apollo",
+  "team_id": null,
+  "updated_at": "2026-11-30T15:10:36.699505+00:00"
  },
  {
   "bio": null,
@@ -369,6 +445,24 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-01T04:54:42.817645+00:00",
+  "full_ign": "DNE・MIT1KA",
+  "id": "763a6429-2c90-4b3b-a80f-7a324e89eb06",
+  "ign": "MIT1KA",
+  "kana": "ミチーカ",
+  "links": {
+   "x": "https://x.com/hunnyboy457"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "mit1ka",
+  "team_id": "0cfa7682-da93-4eee-a695-37a61e947d13",
+  "updated_at": "2026-12-01T04:54:42.817645+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T18:15:36.472646+00:00",
   "full_ign": "A7・Guizao",
   "id": "78ef4fe1-d61c-40ac-b4f8-7acd28c4aae0",
@@ -445,6 +539,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-30T15:02:10.570335+00:00",
+  "full_ign": "RIG・miz",
+  "id": "8528b2a9-35ca-4ca7-b23b-16f77266abff",
+  "ign": "miz",
+  "kana": "ミズ",
+  "links": {
+   "x": "https://x.com/mizcop_pubg",
+   "youtube": "https://www.youtube.com/@noyz_miz"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "miz",
+  "team_id": "addbed54-cee8-433f-bb60-c89adea1c582",
+  "updated_at": "2026-11-30T15:02:10.570335+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-29T17:36:06.696931+00:00",
   "full_ign": "SOUL・Jokerr",
   "id": "87e56f5a-9a4d-43c3-8b0d-497f48caf5e1",
@@ -462,6 +575,24 @@
   "slug": "jokerr",
   "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
   "updated_at": "2026-11-29T17:36:06.696931+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-01T04:47:23.359644+00:00",
+  "full_ign": null,
+  "id": "89073bdb-4bc8-4c70-bfc0-2564bf7baed4",
+  "ign": "Ace",
+  "kana": "エース",
+  "links": {
+   "x": "https://x.com/jeongdong88738"
+  },
+  "nationality": "韓国",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "ace",
+  "team_id": null,
+  "updated_at": "2026-12-01T04:47:23.359644+00:00"
  },
  {
   "bio": null,
@@ -521,6 +652,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-11-30T15:06:25.764224+00:00",
+  "full_ign": null,
+  "id": "96a454c5-49ba-4749-a80a-c943d49a67aa",
+  "ign": "Devine",
+  "kana": "ディバイン",
+  "links": {
+   "x": "https://x.com/Devine_pubg",
+   "youtube": "https://www.youtube.com/channel/UCj0xoslVae2aN0oHY6Ka9Yw"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "devine",
+  "team_id": null,
+  "updated_at": "2026-11-30T15:06:25.764224+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T09:22:56.443356+00:00",
   "full_ign": "FURIA・Ayala",
   "id": "a0cbd99b-df7d-4f86-8246-149ef1655559",
@@ -538,6 +688,25 @@
   "slug": "ayala",
   "team_id": "d03b055f-aa1a-498a-9b63-1bbeb9eba3d8",
   "updated_at": "2026-11-21T09:22:56.443356+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-30T14:55:11.049303+00:00",
+  "full_ign": "RIG・YamaK",
+  "id": "a298d2fd-2c81-4951-a6ca-8a382c01ee3a",
+  "ign": "YamaK",
+  "kana": "ヤマケー",
+  "links": {
+   "x": "https://x.com/yamake19",
+   "youtube": "https://www.youtube.com/@yamak_reignite"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "yamak",
+  "team_id": "addbed54-cee8-433f-bb60-c89adea1c582",
+  "updated_at": "2026-11-30T14:55:11.049303+00:00"
  },
  {
   "bio": "Battlegrounds Mobile India International Cup 2025 - MVP",
@@ -575,6 +744,63 @@
   "slug": "eren",
   "team_id": "49178ae0-65ea-407b-9d95-84604faa6fb9",
   "updated_at": "2026-11-21T17:52:58.187412+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-01T04:50:24.464533+00:00",
+  "full_ign": "MTR・相棒最強",
+  "id": "b66715ed-e471-4934-80e5-b773359b9d0d",
+  "ign": "相棒最強",
+  "kana": "アイボウサイキョウ",
+  "links": {
+   "x": "https://x.com/aibosaikyo",
+   "youtube": "https://www.youtube.com/channel/UCq51UGDaHvtpOAlfToMO3CQ"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "aibosaikyo",
+  "team_id": "447aa3d0-f3ed-467e-942a-f4705fc1ce3b",
+  "updated_at": "2026-12-01T04:50:24.464533+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-01T04:52:10.326677+00:00",
+  "full_ign": "MTR・REX",
+  "id": "c6d3e954-0ce8-478f-a16c-b90446f0417c",
+  "ign": "REX",
+  "kana": "レックス",
+  "links": {
+   "x": "https://x.com/st_sxs_",
+   "youtube": "https://youtube.com/@rex_pubgm"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "rex",
+  "team_id": "447aa3d0-f3ed-467e-942a-f4705fc1ce3b",
+  "updated_at": "2026-12-01T04:52:10.326677+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-01T04:48:53.847454+00:00",
+  "full_ign": "MTR・PINE喰",
+  "id": "c9745946-463f-4338-a6ea-9d865d92ec7f",
+  "ign": "PINE",
+  "kana": "パイン",
+  "links": {
+   "x": "https://x.com/pinexaim",
+   "youtube": "https://www.youtube.com/@PINExAIM"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "pine",
+  "team_id": "447aa3d0-f3ed-467e-942a-f4705fc1ce3b",
+  "updated_at": "2026-12-01T04:48:53.847454+00:00"
  },
  {
   "bio": null,
@@ -760,6 +986,45 @@
   "slug": "soez",
   "team_id": "da3ac03d-bd36-4269-9f55-9a8a8f673a92",
   "updated_at": "2026-11-21T16:47:15.580525+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-30T15:03:45.319448+00:00",
+  "full_ign": null,
+  "id": "eed84e01-244f-4eba-bde4-4f7c1e5781a7",
+  "ign": "SaRa",
+  "kana": "サラ",
+  "links": {
+   "instagram": "https://www.instagram.com/sarapubgm",
+   "x": "https://x.com/BLUEBERRYNOOB__",
+   "youtube": "https://www.youtube.com/channel/UCIwN3UWNK9XR2lH34kxZrsg"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "sara",
+  "team_id": null,
+  "updated_at": "2026-11-30T15:03:45.319448+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-11-30T14:57:56.904451+00:00",
+  "full_ign": "RIG・Nagon",
+  "id": "f03a9269-0359-4b6e-9ba3-306eda32c8e4",
+  "ign": "Nagon",
+  "kana": "ナゴン",
+  "links": {
+   "x": "https://x.com/evan_decibel",
+   "youtube": "https://www.youtube.com/c/%E3%81%AA%E3%81%94%E3%82%93%E3%81%A1%E3%82%83%E3%82%93%E3%81%AD%E3%82%8B%E3%82%93"
+  },
+  "nationality": "日本",
+  "photo_url": null,
+  "real_name": null,
+  "role": null,
+  "slug": "nagon",
+  "team_id": "addbed54-cee8-433f-bb60-c89adea1c582",
+  "updated_at": "2026-11-30T14:57:56.904451+00:00"
  },
  {
   "bio": null,

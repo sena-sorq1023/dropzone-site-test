@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "author_name": "SoRq",
+  "body": "PUBG MOBILEの国内eスポーツ情報をお届けする「DROPZONE」の公式サイトをオープンしました。\n\nこれまでXで発信してきた「PUBG MOBILE ESPORTS NEWS」は、名前を新たに「DROPZONE」として、ニュースとデータの両方を届けるサイトに生まれ変わります。\n\n## DROPZONEでできること\n\n- **NEWS**：大会の開催情報や結果、チームの動きなど国内シーンの最新ニュース\n- **TOURNAMENTS**：国内外の大会の日程・フォーマット・順位・賞金\n- **TEAMS**：チームの所属選手や大会成績\n- **PLAYERS**：選手のプロフィールや所属歴\n- **TRANSFERS**：選手の加入・離脱などの移籍情報\n\n大会やチーム、選手のページはお互いにつながっているので、気になる大会からチーム、チームから選手へとたどっていくことができます。\n\n## 有志の編集部が運営しています\n\nDROPZONEの記事やデータは、PUBG MOBILEのeスポーツが好きな有志の編集部が作っています。情報の誤りや掲載のご希望があれば、XやDiscordからお気軽にお知らせください。\n\n## 公式SNS\n\n- X：[@DROPZONE_NEWS](https://x.com/DROPZONE_NEWS)\n- YouTube：[DROPZONE](https://youtube.com/@dropzone-news)\n- Discord：[DROPZONE コミュニティ](https://discord.gg/xJnbbs3Q35)\n\n国内のPUBG MOBILEシーンを、もっと見やすく、もっと楽しく。これからのDROPZONEをよろしくお願いします。",
+  "category": "news",
+  "cover_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/articles/2026-12/7112618f-afff-4ed4-beb3-06774067b9ac.webp",
+  "created_at": "2026-12-01T07:30:19.041979+00:00",
+  "featured": true,
+  "id": "f19dcce2-1b28-40e1-ace6-80993f29debd",
+  "lead": "PUBG MOBILEの国内eスポーツ情報をまとめるサイト「DROPZONE」の公式サイトをオープンしました。ニュースに加え、大会結果・チーム・選手・移籍情報をひとつのサイトで確認できます。",
+  "player_ids": [],
+  "published_at": "2026-12-01T07:30:00+00:00",
+  "scope": "japan",
+  "slug": "news-site-open",
+  "team_ids": [],
+  "title": "DROPZONE 公式サイトオープンのお知らせ",
+  "tournament_id": null,
+  "updated_at": "2026-12-01T07:38:04.754977+00:00"
+ }
+]
