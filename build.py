@@ -332,7 +332,7 @@ def page(path, title, body, *, desc='', on='', og_image='', ticker=''):
 <div class="ft-top"><a class="logo" href="/" aria-label="DROPZONE トップ"><img src="/assets/logo.webp" alt="DROPZONE" width="240" height="54" loading="lazy"></a>
 <nav aria-label="フッターメニュー">{"".join(f'<a href="{h}">{l}</a>' for l, h in NAV)}<a href="/staff/">編集部</a><a href="https://x.com/DROPZONE_NEWS" target="_blank" rel="noopener">X @DROPZONE_NEWS</a></nav></div>
 <p class="ft-note">※DROPZONEはファンが運営する非公式の情報サイトで、KRAFTON, Inc.とは関係ありません。</p>
-<p class="ft-copy">© 2026 KRAFTON, INC. ALL RIGHTS RESERVED.<br>© 2026 DROPZONE / SENA STUDIO. ALL RIGHTS RESERVED.</p>
+<p class="ft-copy">© 2026 KRAFTON, INC. ALL RIGHTS RESERVED.<br>© 2026 DROPZONE. ALL RIGHTS RESERVED. DROPZONE IS MANAGED AND OPERATED BY SENA STUDIO.</p>
 </div></footer>
 <script src="/assets/site.js" defer></script>
 </body>
