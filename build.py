@@ -309,7 +309,7 @@ def page(path, title, body, *, desc='', on='', og_image='', ticker=''):
 <meta property="og:url" content="{e(url)}">
 {og}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@PUBGM_NewsNow">
+<meta name="twitter:site" content="@DROPZONE_NEWS">
 <meta name="theme-color" content="#0E0F12">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -330,7 +330,7 @@ def page(path, title, body, *, desc='', on='', og_image='', ticker=''):
 <main id="main" class="wrap main">{body}</main>
 <footer class="ft"><div class="wrap ft-in">
 <div class="ft-top"><a class="logo" href="/" aria-label="DROPZONE トップ"><img src="/assets/logo.webp" alt="DROPZONE" width="240" height="54" loading="lazy"></a>
-<nav aria-label="フッターメニュー">{"".join(f'<a href="{h}">{l}</a>' for l, h in NAV)}<a href="/staff/">編集部</a><a href="https://x.com/PUBGM_NewsNow" target="_blank" rel="noopener">X @PUBGM_NewsNow</a></nav></div>
+<nav aria-label="フッターメニュー">{"".join(f'<a href="{h}">{l}</a>' for l, h in NAV)}<a href="/staff/">編集部</a><a href="https://x.com/DROPZONE_NEWS" target="_blank" rel="noopener">X @DROPZONE_NEWS</a></nav></div>
 <p class="ft-note">※DROPZONEはファンが運営する非公式の情報サイトで、KRAFTON, Inc.とは関係ありません。</p>
 <p class="ft-copy">© 2026 DROPZONE. All Rights Reserved. | © 2026 SENA STUDIO.</p>
 </div></footer>
