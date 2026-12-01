@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '*/10 * * * *'   # 10分ごとに変更を確認（Supabaseの休止防止も兼ねる）
   workflow_dispatch:          # Actions 画面から手動で実行
+  repository_dispatch:        # 管理画面で「保存して公開」したときにSupabaseから呼ばれる
+    types: [publish]
   push:
     branches: [main]
 
