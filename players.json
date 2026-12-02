@@ -766,6 +766,24 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-01T17:45:19.934683+00:00",
+  "full_ign": "not・MOLODOY",
+  "id": "c40358b2-d93c-42ca-bf19-310b0d8ad7df",
+  "ign": "MOLODOY",
+  "kana": "モロドイ",
+  "links": {
+   "instagram": "https://www.instagram.com/molodoypubgmm?dmpr=MWhkMnZtczI0aGx0ZA=="
+  },
+  "nationality": "ウズベキスタン",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/3be5f0c7-3d89-43c5-845d-b4f92a1333d1.png",
+  "real_name": "Qobilov Sarvarbek",
+  "role": null,
+  "slug": "molodoy",
+  "team_id": "22c394ab-ce9e-4603-b7b0-d7f0747e8c6d",
+  "updated_at": "2026-12-01T17:47:24.169953+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-12-01T04:52:10.326677+00:00",
   "full_ign": "MTR・REX",
   "id": "c6d3e954-0ce8-478f-a16c-b90446f0417c",
