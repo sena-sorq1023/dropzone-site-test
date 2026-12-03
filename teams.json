@@ -90,6 +90,48 @@
  },
  {
   "achievements": [],
+  "coach": "KoreaP1ayer",
+  "created_at": "2026-12-02T17:54:44.25481+00:00",
+  "description": null,
+  "founded": "2024",
+  "id": "22f4f0d9-95d2-4133-bde9-dbecf9e9db85",
+  "kana": "キノトロープ ゲーミング",
+  "links": {
+   "website": "https://www.kinotropegaming.com/",
+   "x": "https://x.com/KINOTROPEgaming"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/1448e494-d1b1-4474-ab2d-a07b7e82bd73.webp",
+  "manager": null,
+  "name": "KINOTROPE gaming",
+  "region": "日本",
+  "slug": "kn",
+  "status": "inactive",
+  "tag": "KN",
+  "updated_at": "2026-12-02T17:54:44.25481+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-12-02T18:11:13.286927+00:00",
+  "description": null,
+  "founded": "2019",
+  "id": "245bdad1-6c40-438c-a9c9-1bd02009a447",
+  "kana": "インフルエンス レイジ",
+  "links": {
+   "instagram": "https://www.instagram.com/inf.rage",
+   "x": "https://x.com/inf_rage"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/e764a0c8-e0ca-4b4c-aefe-19c0291971d2.webp",
+  "manager": null,
+  "name": "INFLUENCE RAGE",
+  "region": "ブラジル",
+  "slug": "inf",
+  "status": "active",
+  "tag": "INF",
+  "updated_at": "2026-12-02T18:11:13.286927+00:00"
+ },
+ {
+  "achievements": [],
   "coach": "Cleon",
   "created_at": "2026-11-29T16:34:16.444429+00:00",
   "description": null,
@@ -297,6 +339,32 @@
   "status": "active",
   "tag": "WBG",
   "updated_at": "2026-11-28T17:24:33.003901+00:00"
+ },
+ {
+  "achievements": [
+   "PUBG Mobile Global Open 2024 - 優勝",
+   "PUBG Mobile World Cup 2024 - 準優勝",
+   "PUBG Mobile Global Open 2025 - 5位",
+   "PUBG Mobile Japan League Season 5 Phase 2 - 優勝"
+  ],
+  "coach": "MimoriN",
+  "created_at": "2026-12-02T17:35:36.363921+00:00",
+  "description": "解散:2026-11-26\nPMGO 2024にて日本チーム初の世界大会優勝という快挙を成し遂げた。",
+  "founded": "2018",
+  "id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "kana": "リジェクト",
+  "links": {
+   "website": "https://reject.jp/",
+   "x": "https://x.com/RC_REJECT"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/dd73d05e-3ce0-40c6-b5cc-a0036d6d3730.webp",
+  "manager": null,
+  "name": "REJECT",
+  "region": "日本",
+  "slug": "rc",
+  "status": "disbanded",
+  "tag": "RC",
+  "updated_at": "2026-12-02T17:35:36.363921+00:00"
  },
  {
   "achievements": [],
@@ -756,7 +824,7 @@
   "description": null,
   "founded": "2026",
   "id": "db088e6d-d0e9-4fee-b200-cdd61f57879a",
-  "kana": null,
+  "kana": "バレル",
   "links": {
    "x": "https://x.com/_VARREL"
   },
@@ -767,7 +835,7 @@
   "slug": "varrel",
   "status": "active",
   "tag": "VL",
-  "updated_at": "2026-11-20T17:07:16.650124+00:00"
+  "updated_at": "2026-12-03T16:35:57.464136+00:00"
  },
  {
   "achievements": [],

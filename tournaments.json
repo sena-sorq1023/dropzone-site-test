@@ -96,6 +96,39 @@
   "updated_at": "2026-11-10T15:55:17.600832+00:00"
  },
  {
+  "created_at": "2026-12-03T05:52:55.527524+00:00",
+  "description": "MAPLE ARMYが主催する主催・制作する、 PUBG MOBILEの年間大会シリーズです。\nCRUX INVITATION PUBG MOBILE 2026では、2026年のCRUXを戦い抜いた成績上位チームのみを招待し、年間王者を決定します。",
+  "end_date": "2026-12-27",
+  "format": "オンライン",
+  "id": "336e758a-5d5d-4f32-9284-268b9380e5d9",
+  "liquipedia_url": null,
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/tournaments/2026-12/40413b52-9f1f-419e-a591-c910b84e2710.webp",
+  "name": "CRUX INVITATION PUBG MOBILE 2026",
+  "operator": "PMSB",
+  "organizer": "MAPLE ARMY",
+  "prize": "￥28,000",
+  "region": "日本",
+  "scope": "japan",
+  "series": "CRUX",
+  "short_name": "CRUX INV.26",
+  "slug": "crux-invi26",
+  "start_date": "2026-11-21",
+  "status": "ongoing",
+  "streams": [
+   {
+    "label": "LAST CHANCE - DAY1",
+    "url": "https://youtube.com/live/zn1uJyoLTXk"
+   },
+   {
+    "label": "LAST CHANCE - DAY2",
+    "url": "https://youtube.com/live/fdJsbHc5DLM"
+   }
+  ],
+  "team_count": "24",
+  "tier": "3",
+  "updated_at": "2026-12-03T05:56:44.254045+00:00"
+ },
+ {
   "created_at": "2026-11-10T15:55:17.600832+00:00",
   "description": null,
   "end_date": null,
@@ -377,7 +410,7 @@
   "short_name": "PMGC 2026",
   "slug": "pmgc2026",
   "start_date": "2026-11-26",
-  "status": "upcoming",
+  "status": "ongoing",
   "streams": [
    {
     "label": "The Gauntlet - DAY1",
@@ -390,11 +423,23 @@
    {
     "label": "Group Green - DAY1",
     "url": "https://www.youtube.com/live/cW3qagBiGSQ"
+   },
+   {
+    "label": "Group Green - DAY2",
+    "url": "https://www.youtube.com/live/KBhuWvzzJr4"
+   },
+   {
+    "label": "Group Red - DAY1",
+    "url": "https://www.youtube.com/live/ZFeuWxx6unQ"
+   },
+   {
+    "label": "Group Red - DAY2",
+    "url": "https://www.youtube.com/live/C667-EE13Uc"
    }
   ],
   "team_count": "39",
   "tier": "1",
-  "updated_at": "2026-11-29T17:16:14.150561+00:00"
+  "updated_at": "2026-12-03T05:54:14.837027+00:00"
  },
  {
   "created_at": "2026-11-10T15:55:17.600832+00:00",

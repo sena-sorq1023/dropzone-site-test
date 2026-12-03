@@ -1,1 +1,134 @@
-[]
+[
+ {
+  "created_at": "2026-12-03T09:38:59.758462+00:00",
+  "date": "2026-12-03",
+  "from_team_id": "addbed54-cee8-433f-bb60-c89adea1c582",
+  "id": "0178997d-0fba-49ea-92d7-6e0ed1d5b1b8",
+  "kind": "leave",
+  "note": null,
+  "player_id": "3c1740a0-3d90-439b-a854-fa1121fed176",
+  "source_url": "https://x.com/reignitejp/status/2128399158008762564",
+  "to_team_id": null,
+  "updated_at": "2026-12-03T09:38:59.758462+00:00"
+ },
+ {
+  "created_at": "2026-12-02T18:05:49.417621+00:00",
+  "date": "2026-11-19",
+  "from_team_id": "22f4f0d9-95d2-4133-bde9-dbecf9e9db85",
+  "id": "150788e5-c9e6-4fd7-851c-61cc28c65b32",
+  "kind": "leave",
+  "note": null,
+  "player_id": "1878de3f-7c32-483e-8962-e46cba741c95",
+  "source_url": "https://x.com/KINOTROPEgaming/status/2123325403460690219",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T18:05:49.417621+00:00"
+ },
+ {
+  "created_at": "2026-12-02T17:38:28.464426+00:00",
+  "date": "2026-11-26",
+  "from_team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "id": "65b41cc8-1506-45be-aecd-cb8eadd69421",
+  "kind": "leave",
+  "note": null,
+  "player_id": "5d82a980-ea60-486f-88fc-84f44b5f0eaf",
+  "source_url": "https://x.com/RC_REJECT/status/2125907423156482489",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T17:38:28.464426+00:00"
+ },
+ {
+  "created_at": "2026-12-02T17:46:57.551438+00:00",
+  "date": "2026-11-26",
+  "from_team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "id": "74ec5144-d62b-42f2-9b72-e44b514f496f",
+  "kind": "leave",
+  "note": null,
+  "player_id": "35286fd8-4715-4e80-a9f2-7266f1cf5742",
+  "source_url": "https://x.com/RC_REJECT/status/2125907423156482489",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T17:47:06.713958+00:00"
+ },
+ {
+  "created_at": "2026-12-02T18:06:14.343889+00:00",
+  "date": "2026-11-19",
+  "from_team_id": "22f4f0d9-95d2-4133-bde9-dbecf9e9db85",
+  "id": "7f9e32d5-6066-4d4b-b4b7-54e9d9f0c99d",
+  "kind": "leave",
+  "note": null,
+  "player_id": "e5e8dc40-c531-43c1-a815-189929edcd3a",
+  "source_url": "https://x.com/KINOTROPEgaming/status/2123325403460690219",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T18:06:14.343889+00:00"
+ },
+ {
+  "created_at": "2026-12-02T18:05:01.123605+00:00",
+  "date": "2026-11-19",
+  "from_team_id": "22f4f0d9-95d2-4133-bde9-dbecf9e9db85",
+  "id": "849c0139-4cb6-4e7a-9646-49f2193929c9",
+  "kind": "leave",
+  "note": null,
+  "player_id": "1a51b200-8c37-4967-8009-15b06601a5bc",
+  "source_url": "https://x.com/KINOTROPEgaming/status/2123325403460690219",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T18:05:01.123605+00:00"
+ },
+ {
+  "created_at": "2026-12-03T04:36:58.217322+00:00",
+  "date": "2026-09-08",
+  "from_team_id": "245bdad1-6c40-438c-a9c9-1bd02009a447",
+  "id": "90ef340b-f241-4b8a-989f-37a448473054",
+  "kind": "join",
+  "note": null,
+  "player_id": "288349f7-e0d6-43e4-90c8-4b383b59d59f",
+  "source_url": "https://www.instagram.com/reel/DdCtZMHMC8P/",
+  "to_team_id": "590ed617-b6bf-495f-9fa4-8dbe7dc679e3",
+  "updated_at": "2026-12-03T04:36:58.217322+00:00"
+ },
+ {
+  "created_at": "2026-12-02T17:37:51.623507+00:00",
+  "date": "2026-11-26",
+  "from_team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "id": "97c523df-dc15-40ce-b450-bb073313b174",
+  "kind": "leave",
+  "note": null,
+  "player_id": "eed84e01-244f-4eba-bde4-4f7c1e5781a7",
+  "source_url": "https://x.com/RC_REJECT/status/2125907423156482489",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T17:37:51.623507+00:00"
+ },
+ {
+  "created_at": "2026-12-02T18:05:21.828089+00:00",
+  "date": "2026-11-19",
+  "from_team_id": "22f4f0d9-95d2-4133-bde9-dbecf9e9db85",
+  "id": "c08c8caa-5dac-43d9-bc7d-4c7d34474c78",
+  "kind": "leave",
+  "note": null,
+  "player_id": "86376aea-9235-4e31-bed7-ad43258c74de",
+  "source_url": "https://x.com/KINOTROPEgaming/status/2123325403460690219",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T18:05:21.828089+00:00"
+ },
+ {
+  "created_at": "2026-12-02T17:48:21.17191+00:00",
+  "date": "2026-11-26",
+  "from_team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "id": "e6483d60-6bef-433a-ad0b-1a2dffd716ad",
+  "kind": "retire",
+  "note": null,
+  "player_id": "a572648e-0933-49f0-9b78-4421793d9b2c",
+  "source_url": "https://x.com/cocoa12390/status/2125941214549840205",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T17:48:21.17191+00:00"
+ },
+ {
+  "created_at": "2026-12-02T17:38:56.366125+00:00",
+  "date": "2026-11-26",
+  "from_team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "id": "eb2fb33d-200c-4db4-9e07-4e29e351bf74",
+  "kind": "leave",
+  "note": null,
+  "player_id": "96a454c5-49ba-4749-a80a-c943d49a67aa",
+  "source_url": "https://x.com/RC_REJECT/status/2125907423156482489",
+  "to_team_id": null,
+  "updated_at": "2026-12-02T17:38:56.366125+00:00"
+ }
+]

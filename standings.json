@@ -1,5 +1,33 @@
 [
  {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "096cdf0d-89a5-47e8-9068-fbe7c751f065",
+  "kill_pts": 60,
+  "note": "Grand Finals",
+  "place_pts": 36,
+  "rank": 3,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "c7013196-7d28-42eb-848a-24a5344b7118",
+  "team_name": null,
+  "total": 96,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 2
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "0c589fc3-5d11-48c7-949a-9db381a5305c",
+  "kill_pts": 66,
+  "note": "Grand Finals",
+  "place_pts": 47,
+  "rank": 2,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "team_name": null,
+  "total": 113,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 3
+ },
+ {
   "created_at": "2026-11-30T17:47:16.380953+00:00",
   "id": "0e6661fb-7b54-4d30-a163-a09b255b4d28",
   "kill_pts": 55,
@@ -42,6 +70,34 @@
   "wwcd": 1
  },
  {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "1a1437ec-cfef-477c-a356-107007f89476",
+  "kill_pts": 33,
+  "note": "Last Chance",
+  "place_pts": 23,
+  "rank": 11,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "db088e6d-d0e9-4fee-b200-cdd61f57879a",
+  "team_name": null,
+  "total": 56,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "1d4eebb9-07d0-4c9f-b504-4e697a834f1c",
+  "kill_pts": 44,
+  "note": "Last Chance",
+  "place_pts": 22,
+  "rank": 10,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "fb8d0200-9a4e-470b-8ac7-8b5822a2b474",
+  "team_name": null,
+  "total": 66,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "1f8a015c-661e-4236-8b9a-180c7cdbfd9a",
   "kill_pts": 55,
@@ -54,6 +110,20 @@
   "total": 94,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
   "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "1ff43ac8-b837-4c8b-8e29-b807e2502252",
+  "kill_pts": 30,
+  "note": "敗退",
+  "place_pts": 4,
+  "rank": 14,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "Luminous",
+  "total": 34,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-30T17:47:16.380953+00:00",
@@ -112,6 +182,20 @@
   "wwcd": 1
  },
  {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "34a873bd-b9c1-4f2d-9b25-acd7b69bc2e7",
+  "kill_pts": 55,
+  "note": "Last Chance",
+  "place_pts": 35,
+  "rank": 4,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "9a02e750-fe5b-4289-b8c6-e7287ea0ce10",
+  "team_name": null,
+  "total": 90,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "391c10ac-2a2a-46c7-8a4d-64eb513df631",
   "kill_pts": 54,
@@ -124,6 +208,20 @@
   "total": 82,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
   "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "39f1e600-ff35-44c9-9b3d-d424a8097eaa",
+  "kill_pts": 26,
+  "note": "敗退",
+  "place_pts": 3,
+  "rank": 16,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "20e6f1bc-0f1b-49b3-98de-18e629ee50e1",
+  "team_name": null,
+  "total": 29,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
@@ -140,6 +238,34 @@
   "wwcd": 1
  },
  {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "3c4fa784-f1d5-499c-ac88-a72075b84462",
+  "kill_pts": 86,
+  "note": "MAIN EVENT",
+  "place_pts": 38,
+  "rank": 2,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "Quarteto",
+  "total": 124,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "3ca1640c-994d-46e8-985d-286c09cc4da3",
+  "kill_pts": 38,
+  "note": "敗退",
+  "place_pts": 11,
+  "rank": 15,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "fb4294b2-efa3-41c5-8423-63738e3a4099",
+  "team_name": null,
+  "total": 49,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
   "created_at": "2026-11-30T17:47:16.380953+00:00",
   "id": "3ffd3e67-687f-4114-91c4-0af877837227",
   "kill_pts": 60,
@@ -152,6 +278,48 @@
   "total": 99,
   "updated_at": "2026-11-30T17:47:16.380953+00:00",
   "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "418b8269-af17-4bc4-9c73-b7976fc6a063",
+  "kill_pts": 55,
+  "note": "Last Chance",
+  "place_pts": 35,
+  "rank": 5,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "c752dac9-9e01-43ea-bb88-d4700fabe776",
+  "team_name": null,
+  "total": 90,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "43caeae3-34ee-4ac4-a579-1d205f3339e9",
+  "kill_pts": 55,
+  "note": "MAIN EVENT",
+  "place_pts": 19,
+  "rank": 4,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": "6f8f0417-501f-4777-a569-7a0b871f0797",
+  "team_name": null,
+  "total": 74,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "4dabf0ca-064f-4350-b5b3-44c2bd658156",
+  "kill_pts": 29,
+  "note": "MAIN EVENT",
+  "place_pts": 22,
+  "rank": 8,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": "ba08dccf-0e29-4340-bd78-34d123847f21",
+  "team_name": null,
+  "total": 51,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
@@ -168,6 +336,20 @@
   "wwcd": 3
  },
  {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "5ab1b12c-2952-4cd2-bc48-1c28e827fadd",
+  "kill_pts": 28,
+  "note": "MAIN EVENT",
+  "place_pts": 27,
+  "rank": 7,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "NOZEL",
+  "total": 55,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-11-30T17:47:16.380953+00:00",
   "id": "638526b1-802b-4754-88b1-790db8416a1d",
   "kill_pts": 71,
@@ -179,6 +361,20 @@
   "team_name": null,
   "total": 89,
   "updated_at": "2026-12-01T04:57:12.760063+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "6471bd8c-3093-488d-ac9c-d9b8098a73bf",
+  "kill_pts": 63,
+  "note": "Last Chance",
+  "place_pts": 18,
+  "rank": 6,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "aee82507-3eba-4575-9745-da493b4bc21d",
+  "team_name": null,
+  "total": 81,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
   "wwcd": 1
  },
  {
@@ -221,6 +417,20 @@
   "team_name": null,
   "total": 44,
   "updated_at": "2026-11-30T17:47:16.380953+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "73e2bd0d-0c79-4fee-8c06-c804b60330b0",
+  "kill_pts": 43,
+  "note": "MAIN EVENT",
+  "place_pts": 28,
+  "rank": 5,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "ReveL",
+  "total": 71,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
   "wwcd": 0
  },
  {
@@ -280,6 +490,20 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "86255892-9f59-49f1-a661-4a942505ed89",
+  "kill_pts": 38,
+  "note": "敗退",
+  "place_pts": 12,
+  "rank": 14,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "65559994-a634-4567-87ac-034e3f11be24",
+  "team_name": null,
+  "total": 50,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "91aff3ea-d481-438a-a01d-3ca88804786b",
   "kill_pts": 61,
@@ -292,6 +516,20 @@
   "total": 102,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
   "wwcd": 2
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "98303785-10c2-4a8d-b47d-ee9cfb501acb",
+  "kill_pts": 27,
+  "note": "敗退",
+  "place_pts": 4,
+  "rank": 15,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "ZEXAL CLAN",
+  "total": 31,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
@@ -308,6 +546,20 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "9e5eabe2-1b54-4850-b4e1-520528b942af",
+  "kill_pts": 46,
+  "note": "Last Chance",
+  "place_pts": 22,
+  "rank": 9,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "3a7a90da-8436-43f1-a991-2361f0d42784",
+  "team_name": null,
+  "total": 68,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "a863f18c-e2d9-4acf-98c5-32d149226ad7",
   "kill_pts": 60,
@@ -319,6 +571,62 @@
   "team_name": null,
   "total": 78,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "a9ac3e26-12fc-4114-942e-957a8b915294",
+  "kill_pts": 26,
+  "note": "敗退",
+  "place_pts": 17,
+  "rank": 11,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "ESU",
+  "total": 43,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "ac97ae72-31ff-4d38-af7d-8f5f42f00cc0",
+  "kill_pts": 7,
+  "note": "敗退",
+  "place_pts": 3,
+  "rank": 16,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "ZENITH",
+  "total": 10,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "ad5253e1-d531-40cb-a783-97689f19e494",
+  "kill_pts": 72,
+  "note": "MAIN EVENT",
+  "place_pts": 35,
+  "rank": 3,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "Team FS",
+  "total": 107,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "af08f534-38b3-4e94-9bf7-adca85c9989a",
+  "kill_pts": 23,
+  "note": "敗退",
+  "place_pts": 16,
+  "rank": 13,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "Try Force",
+  "total": 39,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
   "wwcd": 0
  },
  {
@@ -348,6 +656,20 @@
   "total": 70,
   "updated_at": "2026-11-30T17:47:16.380953+00:00",
   "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "c1042504-a2fc-459f-a580-6158392c73a7",
+  "kill_pts": 58,
+  "note": "Last Chance",
+  "place_pts": 19,
+  "rank": 7,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "eb821802-77a1-4049-a172-fa4a3280756c",
+  "team_name": null,
+  "total": 77,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-30T17:47:16.380953+00:00",
@@ -392,6 +714,62 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "c96af62a-e4d2-4e1b-9f79-b2d9110e3ee6",
+  "kill_pts": 31,
+  "note": "敗退",
+  "place_pts": 9,
+  "rank": 12,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "ZELOS PULSE",
+  "total": 40,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "cbbe6386-3aad-436f-9b53-c422de03ba48",
+  "kill_pts": 92,
+  "note": "MAIN EVENT",
+  "place_pts": 55,
+  "rank": 1,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "MAPLE ARMY",
+  "total": 147,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 5
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "cf453d64-c4cd-44b6-9046-d6f504bc72f2",
+  "kill_pts": 40,
+  "note": "敗退",
+  "place_pts": 15,
+  "rank": 12,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "7bbd4cba-a07b-43df-afcf-af524bbb87ff",
+  "team_name": null,
+  "total": 55,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "d597617c-7c3b-4c38-91bc-c00ffd7efc48",
+  "kill_pts": 50,
+  "note": "Last Chance",
+  "place_pts": 25,
+  "rank": 8,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "2856e87e-3742-4bd8-8813-f85fbcd95bd4",
+  "team_name": null,
+  "total": 75,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "d629b7ca-fa25-4891-9d88-52ca7452887d",
   "kill_pts": 35,
@@ -417,6 +795,76 @@
   "team_name": null,
   "total": 54,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "d8282e31-4a7a-4ea6-b02a-4664270d7bb8",
+  "kill_pts": 28,
+  "note": "敗退",
+  "place_pts": 23,
+  "rank": 13,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "bf2062a5-cb70-4c14-bf0d-5094574c315b",
+  "team_name": null,
+  "total": 51,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T16:33:18.71074+00:00",
+  "id": "ddf32128-74a4-4c57-9329-84d9589856a9",
+  "kill_pts": 89,
+  "note": "Grand Finals",
+  "place_pts": 38,
+  "rank": 1,
+  "stage_id": "e50ab8c3-69a5-4237-8f8e-3288e9aee666",
+  "team_id": "590ed617-b6bf-495f-9fa4-8dbe7dc679e3",
+  "team_name": null,
+  "total": 127,
+  "updated_at": "2026-12-03T16:33:18.71074+00:00",
+  "wwcd": 2
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "e7806408-67fe-4c5e-86b7-9bd94b63131b",
+  "kill_pts": 50,
+  "note": "MAIN EVENT",
+  "place_pts": 12,
+  "rank": 6,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "NV-eSports",
+  "total": 62,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "e7ad96d0-0d76-44e6-80b4-811c8566f99f",
+  "kill_pts": 33,
+  "note": "敗退",
+  "place_pts": 16,
+  "rank": 9,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "Avant Raze",
+  "total": 49,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-03T05:59:49.057898+00:00",
+  "id": "f14cdf55-08b4-467b-9eca-9fd35166a825",
+  "kill_pts": 32,
+  "note": "敗退",
+  "place_pts": 15,
+  "rank": 10,
+  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
+  "team_id": null,
+  "team_name": "moimoi",
+  "total": 47,
+  "updated_at": "2026-12-03T05:59:49.057898+00:00",
   "wwcd": 1
  },
  {
