@@ -625,18 +625,6 @@
  },
  {
   "created_at": "2026-12-03T07:25:49.018495+00:00",
-  "id": "b8bc0169-f706-4c4b-a8ff-158c5aae3e43",
-  "kills": 13,
-  "map_kills": {},
-  "matches": 10,
-  "max_kills": 4,
-  "player_id": "c20e1c7a-ff6e-45f1-acfa-1357af36351d",
-  "stage_id": "cfe16908-52c3-4e04-b1ea-81f8fe9d27ed",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
- },
- {
-  "created_at": "2026-12-03T07:25:49.018495+00:00",
   "id": "c043a18d-f85f-409e-933c-80aa8237f281",
   "kills": 15,
   "map_kills": {},

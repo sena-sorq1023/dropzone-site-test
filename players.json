@@ -207,6 +207,24 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-05T18:05:57.456377+00:00",
+  "full_ign": "FL・Win",
+  "id": "1b43786a-a788-4c5f-a39c-02dcc080a6e0",
+  "ign": "Win",
+  "kana": "ウィン",
+  "links": {
+   "youtube": "https://www.youtube.com/@FLwin.07"
+  },
+  "nationality": "ベトナム",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/bf9fcde3-80df-449d-8445-2e058790021d.webp",
+  "real_name": "Nguyễn Anh Quân",
+  "role": null,
+  "slug": "win",
+  "team_id": "c0067fb8-371f-4cb5-8b17-9ddd3cc5b19c",
+  "updated_at": "2026-12-05T18:05:57.456377+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-23T15:37:12.360026+00:00",
   "full_ign": "FURIA・Higorzd",
   "id": "1d8427a1-d70e-4a8c-bcbb-3d3ad8740360",
@@ -229,15 +247,17 @@
   "full_ign": "NZ・Ryley",
   "id": "1eec2fa9-9c5b-490c-b57c-3295d279747b",
   "ign": "Ryley",
-  "kana": null,
-  "links": {},
-  "nationality": null,
+  "kana": "ジファン",
+  "links": {
+   "x": "https://x.com/Ryley_77"
+  },
+  "nationality": "韓国",
   "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "ryley",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "updated_at": "2026-12-05T17:26:14.1157+00:00"
  },
  {
   "bio": null,
@@ -468,6 +488,24 @@
   "slug": "taiki",
   "team_id": null,
   "updated_at": "2026-12-03T09:38:59.758462+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-05T18:16:04.475505+00:00",
+  "full_ign": "GEEK・EZ4BADBOY",
+  "id": "3e3ea5a3-1108-4c5c-8c46-5d3f2703ab56",
+  "ign": "BADBOY",
+  "kana": "バッドボーイ",
+  "links": {
+   "instagram": "https://www.instagram.com/ez4badboy.pm/"
+  },
+  "nationality": "ウズベキスタン",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/7fac93aa-0178-421a-9c07-adb43e35f794.webp",
+  "real_name": "Ботыров Мухаммадали",
+  "role": null,
+  "slug": "badboy",
+  "team_id": "bf2062a5-cb70-4c14-bf0d-5094574c315b",
+  "updated_at": "2026-12-05T18:16:04.475505+00:00"
  },
  {
   "bio": null,
@@ -1235,15 +1273,17 @@
   "full_ign": "NZ・ODIN",
   "id": "9b874959-052f-467b-adef-e0ab33fe46b6",
   "ign": "ODIN",
-  "kana": null,
-  "links": {},
-  "nationality": null,
+  "kana": "オーディン",
+  "links": {
+   "x": "https://x.com/kangsungho08"
+  },
+  "nationality": "韓国",
   "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "odin",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "updated_at": "2026-12-05T17:25:23.300761+00:00"
  },
  {
   "bio": null,
@@ -1267,15 +1307,17 @@
   "full_ign": "NZ・VeLTex",
   "id": "9e72c718-fc6d-4a07-ade3-b358ae1aceb0",
   "ign": "VeLTex",
-  "kana": null,
-  "links": {},
-  "nationality": null,
+  "kana": "ベルテックス",
+  "links": {
+   "x": "https://x.com/NOZELVeLTexoy4"
+  },
+  "nationality": "日本",
   "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "veltex",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "updated_at": "2026-12-05T17:24:02.168787+00:00"
  },
  {
   "bio": null,
@@ -1461,14 +1503,16 @@
   "id": "c0d57331-cb9c-4131-8dd0-09e5098e1c9f",
   "ign": "HARUKU",
   "kana": null,
-  "links": {},
-  "nationality": null,
+  "links": {
+   "x": "https://x.com/Smiths22R"
+  },
+  "nationality": "日本",
   "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "haruku",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "updated_at": "2026-12-05T17:19:05.785188+00:00"
  },
  {
   "bio": null,
@@ -1483,22 +1527,6 @@
   "real_name": null,
   "role": null,
   "slug": "gach1-oyy",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
- },
- {
-  "bio": null,
-  "created_at": "2026-12-03T07:25:49.018495+00:00",
-  "full_ign": "FS・Mira٭",
-  "id": "c20e1c7a-ff6e-45f1-acfa-1357af36351d",
-  "ign": "Mira٭",
-  "kana": null,
-  "links": {},
-  "nationality": null,
-  "photo_url": null,
-  "real_name": null,
-  "role": null,
-  "slug": "mira",
   "team_id": null,
   "updated_at": "2026-12-03T07:25:49.018495+00:00"
  },
@@ -1526,15 +1554,17 @@
   "full_ign": "NZ・Nightcore",
   "id": "c491eda4-11fd-49c7-86c3-152a2fe686f4",
   "ign": "Nightcore",
-  "kana": null,
-  "links": {},
-  "nationality": null,
+  "kana": "ナイトコア",
+  "links": {
+   "x": "https://x.com/tonkotukotu0"
+  },
+  "nationality": "日本",
   "photo_url": null,
   "real_name": null,
   "role": null,
   "slug": "nightcore",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "updated_at": "2026-12-05T17:23:43.327336+00:00"
  },
  {
   "bio": null,
@@ -1549,8 +1579,8 @@
   "real_name": null,
   "role": null,
   "slug": "hxxpe",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "0d6898bb-6454-4b15-b257-2937aaeb3ef8",
+  "updated_at": "2026-12-05T17:38:07.849108+00:00"
  },
  {
   "bio": null,
@@ -2082,8 +2112,8 @@
   "real_name": null,
   "role": null,
   "slug": "xigua",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "0d6898bb-6454-4b15-b257-2937aaeb3ef8",
+  "updated_at": "2026-12-05T17:38:45.996732+00:00"
  },
  {
   "bio": null,
@@ -2098,8 +2128,8 @@
   "real_name": null,
   "role": null,
   "slug": "nunu",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "0d6898bb-6454-4b15-b257-2937aaeb3ef8",
+  "updated_at": "2026-12-05T17:38:22.16498+00:00"
  },
  {
   "bio": null,
@@ -2130,8 +2160,8 @@
   "real_name": null,
   "role": null,
   "slug": "ponyasss",
-  "team_id": null,
-  "updated_at": "2026-12-03T07:25:49.018495+00:00"
+  "team_id": "0d6898bb-6454-4b15-b257-2937aaeb3ef8",
+  "updated_at": "2026-12-05T17:38:35.50942+00:00"
  },
  {
   "bio": null,

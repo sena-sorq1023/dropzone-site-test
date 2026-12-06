@@ -25,6 +25,24 @@
   "updated_at": "2026-11-29T16:59:48.020869+00:00"
  },
  {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-12-05T17:37:50.012787+00:00",
+  "description": null,
+  "founded": null,
+  "id": "0d6898bb-6454-4b15-b257-2937aaeb3ef8",
+  "kana": "モイモイ",
+  "links": {},
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/65bef72e-ee0b-4d97-936d-9af403e37279.webp",
+  "manager": null,
+  "name": "moimoi",
+  "region": "日本",
+  "slug": "moimoi",
+  "status": "active",
+  "tag": "MOI",
+  "updated_at": "2026-12-05T17:37:50.012787+00:00"
+ },
+ {
   "achievements": [
    "PUBG Mobile World Cup 2026 - 優勝",
    "PUBG Mobile Global Open 2026 Season 2 Türkiye Finals - 優勝"
@@ -277,6 +295,26 @@
   "updated_at": "2026-11-21T14:26:37.599733+00:00"
  },
  {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-12-05T17:18:00.385346+00:00",
+  "description": null,
+  "founded": null,
+  "id": "52dd8aa9-8a46-4f17-aff4-2389a51358bd",
+  "kana": "ノゼル",
+  "links": {
+   "x": "https://x.com/NOZEL_gg"
+  },
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/d1fbc994-29c3-473a-b22f-b7c1ef5ece55.webp",
+  "manager": null,
+  "name": "NOZEL",
+  "region": "日本",
+  "slug": "nozel",
+  "status": "active",
+  "tag": "NZ",
+  "updated_at": "2026-12-05T17:18:00.385346+00:00"
+ },
+ {
   "achievements": [
    "PUBG Mobile World Cup 2024 - 優勝",
    "PUBG Mobile Global Championship 2025 - 優勝"
@@ -452,6 +490,24 @@
   "status": "active",
   "tag": "EA",
   "updated_at": "2026-11-22T16:58:51.35417+00:00"
+ },
+ {
+  "achievements": [],
+  "coach": null,
+  "created_at": "2026-12-05T17:06:49.619805+00:00",
+  "description": null,
+  "founded": null,
+  "id": "8fddef76-e6b3-428b-bd13-5b997f1e9e70",
+  "kana": "ヴェックス",
+  "links": {},
+  "logo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/teams/2026-12/6ad9e1b0-b953-4f7c-99f7-fbcd27339e55.webp",
+  "manager": null,
+  "name": "VEX",
+  "region": "日本",
+  "slug": "vex",
+  "status": "active",
+  "tag": "VEX",
+  "updated_at": "2026-12-05T17:07:33.363229+00:00"
  },
  {
   "achievements": [],
