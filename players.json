@@ -280,6 +280,24 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-10T17:41:05.749571+00:00",
+  "full_ign": "NGX・RAOUF",
+  "id": "209e893e-9561-4257-8434-61bd170bef5b",
+  "ign": "RAOUF",
+  "kana": "ラオフ",
+  "links": {
+   "instagram": "https://www.instagram.com/ngxraouf1/"
+  },
+  "nationality": "アルジェリア",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/e8ab7113-e12d-4941-a912-c66d20cc8ea8.webp",
+  "real_name": "Raouf Abdellah",
+  "role": "IGL",
+  "slug": "raouf",
+  "team_id": "c0511bd8-34e0-4ca3-aaa5-44fdd0c90068",
+  "updated_at": "2026-12-10T17:41:05.749571+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-12-03T07:25:49.018495+00:00",
   "full_ign": "FCN・AngryJIN",
   "id": "234031cf-5802-4d38-a8b5-14eb6e8e33b3",
@@ -434,6 +452,25 @@
   "slug": "keng",
   "team_id": "0cfa7682-da93-4eee-a695-37a61e947d13",
   "updated_at": "2026-11-30T14:45:50.828804+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-10T17:36:12.84952+00:00",
+  "full_ign": "NGX・LORD",
+  "id": "2d92e64e-e06e-47cb-aa93-2b1bfd425cf7",
+  "ign": "LORD",
+  "kana": "ロード",
+  "links": {
+   "instagram": "https://www.instagram.com/3lord4",
+   "youtube": "https://www.youtube.com/@3lord4/videos"
+  },
+  "nationality": "イラク",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/d2bc584d-681e-4ee1-b7aa-5a277acb41d4.webp",
+  "real_name": "Muslim Ahmed Jawad",
+  "role": null,
+  "slug": "lord",
+  "team_id": "c0511bd8-34e0-4ca3-aaa5-44fdd0c90068",
+  "updated_at": "2026-12-10T17:36:12.84952+00:00"
  },
  {
   "bio": null,
@@ -608,6 +645,25 @@
   "slug": "strategy",
   "team_id": null,
   "updated_at": "2026-12-03T07:25:49.018495+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-10T17:53:46.78265+00:00",
+  "full_ign": "NGX・Narvalow",
+  "id": "4baeecfb-2b05-4630-b9e8-d209928506b6",
+  "ign": "Narvalow",
+  "kana": "ナバーロウ",
+  "links": {
+   "instagram": "https://www.instagram.com/narvalow_pubgm",
+   "youtube": "https://www.youtube.com/@narvalow_pubgm9120/videos"
+  },
+  "nationality": "フランス",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/d807e583-afa7-4499-8a1f-7a1332d02f15.webp",
+  "real_name": "Stanislas Pradon",
+  "role": null,
+  "slug": "narvalow",
+  "team_id": "c0511bd8-34e0-4ca3-aaa5-44fdd0c90068",
+  "updated_at": "2026-12-10T18:06:43.476109+00:00"
  },
  {
   "bio": null,
@@ -1033,6 +1089,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-10T17:57:47.938398+00:00",
+  "full_ign": "AKG・Satarrr",
+  "id": "837247f9-f259-4af8-a6f7-7cd996291e74",
+  "ign": "Satar",
+  "kana": "サター",
+  "links": {
+   "instagram": "https://www.instagram.com/btr_satargids",
+   "youtube": "https://www.youtube.com/@SatarGaming07/videos"
+  },
+  "nationality": "インドネシア",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/6bc9f896-eed8-40fa-8d02-39293e73d4c6.webp",
+  "real_name": "Alan Raynold Kumaseh",
+  "role": "IGL",
+  "slug": "satar",
+  "team_id": "f22e3816-4fe2-48a3-b3cf-0954c02dd72e",
+  "updated_at": "2026-12-10T17:57:47.938398+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T14:39:34.445115+00:00",
   "full_ign": "NS・XZY",
   "id": "8425ca48-a9b3-4f37-9e8b-4a4a3fc814c9",
@@ -1360,6 +1435,24 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-10T17:33:18.263396+00:00",
+  "full_ign": "NGX・Koops",
+  "id": "a5081d9d-7930-419f-9b42-5ea2d225ea94",
+  "ign": "Koops",
+  "kana": "クープス",
+  "links": {
+   "instagram": "https://www.instagram.com/koops.pubg/"
+  },
+  "nationality": "アメリカ",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/d28967bc-f75a-4c4f-8d93-415476caf138.webp",
+  "real_name": "Joshua Estrada",
+  "role": null,
+  "slug": "koops",
+  "team_id": "c0511bd8-34e0-4ca3-aaa5-44fdd0c90068",
+  "updated_at": "2026-12-10T17:33:18.263396+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-12-03T07:25:49.018495+00:00",
   "full_ign": "TF・hyde96",
   "id": "a54a0120-0088-47f4-a7d4-e58e763e8346",
@@ -1438,12 +1531,12 @@
    "instagram": "https://www.instagram.com/ios.eren7"
   },
   "nationality": "トルコ",
-  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-11/1af8af4a-a5b1-4dc1-a0de-c6a8b70ea609.webp",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/f8d48f72-54f0-447e-9873-e71d56314ac7.webp",
   "real_name": "Eren Gülenç",
   "role": null,
   "slug": "eren",
   "team_id": "49178ae0-65ea-407b-9d95-84604faa6fb9",
-  "updated_at": "2026-11-21T17:52:58.187412+00:00"
+  "updated_at": "2026-12-10T17:28:57.41415+00:00"
  },
  {
   "bio": null,
