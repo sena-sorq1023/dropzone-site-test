@@ -28,6 +28,20 @@
   "wwcd": 2
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "07be7606-327d-4d24-bedf-42995c0e0593",
+  "kill_pts": 67,
+  "note": null,
+  "place_pts": 19,
+  "rank": 14,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "1e6370e8-8ff8-4b28-b1dc-143e5760ef04",
+  "team_name": null,
+  "total": 86,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 0
+ },
+ {
   "created_at": "2026-12-03T16:33:18.71074+00:00",
   "id": "096cdf0d-89a5-47e8-9068-fbe7c751f065",
   "kill_pts": 60,
@@ -238,6 +252,20 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "32e5bae0-6f60-4084-adfc-ed985afe7975",
+  "kill_pts": 95,
+  "note": null,
+  "place_pts": 49,
+  "rank": 3,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "590ed617-b6bf-495f-9fa4-8dbe7dc679e3",
+  "team_name": null,
+  "total": 144,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-12-03T16:33:18.71074+00:00",
   "id": "34a873bd-b9c1-4f2d-9b25-acd7b69bc2e7",
   "kill_pts": 55,
@@ -378,6 +406,20 @@
   "wwcd": 1
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "4375ae1a-3fb0-4d93-9d85-5cbdfaa5c1af",
+  "kill_pts": 89,
+  "note": null,
+  "place_pts": 38,
+  "rank": 7,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "feaa6e70-c426-4a98-90dc-6bd03c786820",
+  "team_name": null,
+  "total": 127,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-12-03T05:59:49.057898+00:00",
   "id": "43caeae3-34ee-4ac4-a579-1d205f3339e9",
   "kill_pts": 55,
@@ -390,6 +432,20 @@
   "total": 74,
   "updated_at": "2026-12-03T05:59:49.057898+00:00",
   "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "471f0e9e-2928-4eb2-ac72-2123ca85647c",
+  "kill_pts": 101,
+  "note": null,
+  "place_pts": 51,
+  "rank": 2,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "c7013196-7d28-42eb-848a-24a5344b7118",
+  "team_name": null,
+  "total": 152,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 2
  },
  {
   "created_at": "2026-12-03T05:59:49.057898+00:00",
@@ -418,6 +474,20 @@
   "total": 93,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
   "wwcd": 3
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "58be818e-2944-48c5-b813-e798a043f839",
+  "kill_pts": 71,
+  "note": null,
+  "place_pts": 37,
+  "rank": 10,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "f22e3816-4fe2-48a3-b3cf-0954c02dd72e",
+  "team_name": null,
+  "total": 108,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 1
  },
  {
   "created_at": "2026-12-03T05:59:49.057898+00:00",
@@ -488,6 +558,20 @@
   "total": 97,
   "updated_at": "2026-12-10T17:25:42.260467+00:00",
   "wwcd": 2
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "6aa71035-b8cc-46c3-ad69-f39a38fd4a96",
+  "kill_pts": 62,
+  "note": null,
+  "place_pts": 15,
+  "rank": 15,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "22c394ab-ce9e-4603-b7b0-d7f0747e8c6d",
+  "team_name": null,
+  "total": 77,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 0
  },
  {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
@@ -644,6 +728,34 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "87db6953-8683-4102-abdd-2fdd2e40eb28",
+  "kill_pts": 66,
+  "note": null,
+  "place_pts": 31,
+  "rank": 11,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "b68a9c51-3af5-4081-a311-89e783df351b",
+  "team_name": null,
+  "total": 97,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "906921f1-bb58-483c-937b-bc5ef9d955de",
+  "kill_pts": 102,
+  "note": "Champion",
+  "place_pts": 70,
+  "rank": 1,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "team_name": null,
+  "total": 172,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 4
+ },
+ {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
   "id": "91aff3ea-d481-438a-a01d-3ca88804786b",
   "kill_pts": 61,
@@ -712,6 +824,20 @@
   "total": 68,
   "updated_at": "2026-12-03T16:33:18.71074+00:00",
   "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "9fd3d733-a473-4c48-b38a-4cf92b74d5aa",
+  "kill_pts": 84,
+  "note": null,
+  "place_pts": 38,
+  "rank": 8,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "b606f6fc-9a0a-4e9c-8ca2-58e5d916ac4f",
+  "team_name": null,
+  "total": 122,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 2
  },
  {
   "created_at": "2026-11-28T17:35:10.709061+00:00",
@@ -795,6 +921,20 @@
   "team_name": "Try Force",
   "total": 39,
   "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "af125814-4b99-4ce1-bbe1-c80106c6cc9f",
+  "kill_pts": 47,
+  "note": null,
+  "place_pts": 20,
+  "rank": 16,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "f4ee4953-65a8-459c-b47f-8704788360b7",
+  "team_name": null,
+  "total": 67,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
   "wwcd": 0
  },
  {
@@ -1022,6 +1162,48 @@
   "wwcd": 1
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "e5b74560-7b97-4143-a862-a8a5b1975130",
+  "kill_pts": 87,
+  "note": null,
+  "place_pts": 55,
+  "rank": 4,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "da3ac03d-bd36-4269-9f55-9a8a8f673a92",
+  "team_name": null,
+  "total": 142,
+  "updated_at": "2026-12-13T18:02:27.971164+00:00",
+  "wwcd": 3
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "e5c61283-be72-4e55-915e-a782782b5a97",
+  "kill_pts": 66,
+  "note": null,
+  "place_pts": 20,
+  "rank": 13,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "49178ae0-65ea-407b-9d95-84604faa6fb9",
+  "team_name": null,
+  "total": 86,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "e7320cea-97e4-40a3-a2a8-884e9bb6232b",
+  "kill_pts": 88,
+  "note": null,
+  "place_pts": 43,
+  "rank": 6,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "c0511bd8-34e0-4ca3-aaa5-44fdd0c90068",
+  "team_name": null,
+  "total": 131,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-12-03T05:59:49.057898+00:00",
   "id": "e7806408-67fe-4c5e-86b7-9bd94b63131b",
   "kill_pts": 50,
@@ -1050,6 +1232,20 @@
   "wwcd": 0
  },
  {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "e94d62d2-9b2d-4d69-a733-a5c9b48ee360",
+  "kill_pts": 71,
+  "note": null,
+  "place_pts": 38,
+  "rank": 9,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "7b16ce14-089d-432f-9e74-468a4ea05728",
+  "team_name": null,
+  "total": 109,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 1
+ },
+ {
   "created_at": "2026-12-03T05:59:49.057898+00:00",
   "id": "f14cdf55-08b4-467b-9eca-9fd35166a825",
   "kill_pts": 32,
@@ -1061,6 +1257,20 @@
   "team_name": "moimoi",
   "total": 47,
   "updated_at": "2026-12-03T05:59:49.057898+00:00",
+  "wwcd": 1
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "f43c968c-f86e-4e43-b6d9-162c4ef60d50",
+  "kill_pts": 62,
+  "note": null,
+  "place_pts": 29,
+  "rank": 12,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "8d191dc4-f452-4bbc-a730-cb6f9736d998",
+  "team_name": null,
+  "total": 91,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
   "wwcd": 1
  },
  {
@@ -1118,5 +1328,19 @@
   "total": 58,
   "updated_at": "2026-11-29T17:12:40.26849+00:00",
   "wwcd": 0
+ },
+ {
+  "created_at": "2026-12-13T18:01:14.376742+00:00",
+  "id": "fe932dbe-1916-4e0d-bebb-1a35a02f857d",
+  "kill_pts": 87,
+  "note": null,
+  "place_pts": 55,
+  "rank": 5,
+  "stage_id": "4b4e54b3-ecef-4fac-bc1f-fe9ce2cd1aef",
+  "team_id": "c0067fb8-371f-4cb5-8b17-9ddd3cc5b19c",
+  "team_name": null,
+  "total": 142,
+  "updated_at": "2026-12-13T18:01:14.376742+00:00",
+  "wwcd": 2
  }
 ]
