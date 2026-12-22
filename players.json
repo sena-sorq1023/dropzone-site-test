@@ -365,6 +365,24 @@
   "updated_at": "2026-11-21T16:43:35.370554+00:00"
  },
  {
+  "bio": "PUBG Mobile Global Championship 2026 Grand Finals - FMVP",
+  "created_at": "2026-12-22T08:58:03.067435+00:00",
+  "full_ign": "GSTR・Yuseph",
+  "id": "27fe1b64-7a71-4d98-a79d-c3731078cdc8",
+  "ign": "Yuseph",
+  "kana": "ユセフ",
+  "links": {
+   "instagram": "https://www.instagram.com/yuseephh"
+  },
+  "nationality": "トルコ",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/58120e25-245d-4186-8ba2-29adfd63ba8f.webp",
+  "real_name": "Yusuf Oktan",
+  "role": null,
+  "slug": "yuseph",
+  "team_id": "c7013196-7d28-42eb-848a-24a5344b7118",
+  "updated_at": "2026-12-22T08:58:03.067435+00:00"
+ },
+ {
   "bio": null,
   "created_at": "2026-11-21T18:07:46.843394+00:00",
   "full_ign": "A7・Lorranzin",
@@ -667,6 +685,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-22T08:27:22.356216+00:00",
+  "full_ign": "DK・NolBu",
+  "id": "4df79f8c-a1d3-4ed0-9e51-ddf949c2a349",
+  "ign": "NolBu",
+  "kana": "ノルブ",
+  "links": {
+   "instagram": "https://www.instagram.com/dpluskia_nolbu",
+   "youtube": "https://www.youtube.com/@DK_NolBu"
+  },
+  "nationality": "韓国",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/7069b505-44b5-4ecf-8481-a68e33f936d1.webp",
+  "real_name": "Song Su-an",
+  "role": null,
+  "slug": "nolbu",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "updated_at": "2026-12-22T08:31:38.330006+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-11-21T17:26:29.977501+00:00",
   "full_ign": "Aurora・EAST",
   "id": "559ce4de-588c-4628-809d-69c4d6d80401",
@@ -733,6 +770,25 @@
   "slug": "mythic",
   "team_id": "eb821802-77a1-4049-a172-fa4a3280756c",
   "updated_at": "2026-11-23T15:31:20.263068+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-22T08:34:25.336516+00:00",
+  "full_ign": "DK・Cyxae",
+  "id": "5ad7ad17-d72a-44e8-bbac-e0a94f3c04b1",
+  "ign": "Cyxae",
+  "kana": "シージェ",
+  "links": {
+   "instagram": "https://www.instagram.com/cyxae_0429",
+   "youtube": "https://www.youtube.com/channel/UCKi3B0WRW7YDyjbmwUEZJtQ"
+  },
+  "nationality": "韓国",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/c4674938-e1b9-4804-ae25-d894ba8a102f.webp",
+  "real_name": "Choi Young-jae",
+  "role": null,
+  "slug": "cyxae",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "updated_at": "2026-12-22T08:34:25.336516+00:00"
  },
  {
   "bio": null,
@@ -1661,6 +1717,25 @@
  },
  {
   "bio": null,
+  "created_at": "2026-12-22T08:37:32.406806+00:00",
+  "full_ign": "DK・chpz",
+  "id": "c53a2229-2362-4ebf-9122-3a214cf2a02e",
+  "ign": "chpz",
+  "kana": "チプズ",
+  "links": {
+   "instagram": "https://www.instagram.com/dpluskia_chpz",
+   "youtube": "https://www.youtube.com/channel/UC7n1kbSB2kKlK6Xvd0vmu7g"
+  },
+  "nationality": "韓国",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/6e93b4f2-36b4-4303-b8ef-83f2edf0aea9.webp",
+  "real_name": "Jung Yoo-chan",
+  "role": null,
+  "slug": "chpz",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "updated_at": "2026-12-22T08:37:32.406806+00:00"
+ },
+ {
+  "bio": null,
   "created_at": "2026-12-03T07:25:49.018495+00:00",
   "full_ign": "MOI・Hxxpe",
   "id": "c5f23f70-92cf-452e-b0f6-2bed8bb41439",
@@ -2107,6 +2182,25 @@
   "slug": "jiro",
   "team_id": "fb8d0200-9a4e-470b-8ac7-8b5822a2b474",
   "updated_at": "2026-11-20T17:00:55.447807+00:00"
+ },
+ {
+  "bio": null,
+  "created_at": "2026-12-22T08:30:49.682178+00:00",
+  "full_ign": "DK・FAVIAN",
+  "id": "e38b8a37-1184-4286-8f28-fa874e83ed0a",
+  "ign": "FAVIAN",
+  "kana": "ファビアン",
+  "links": {
+   "instagram": "https://www.instagram.com/pubgmfavian",
+   "youtube": "https://www.youtube.com/channel/UC5PxMIrat_P6oF3y5JPfFwA"
+  },
+  "nationality": "韓国",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/324c312f-fd9a-48a8-b811-dafb66fec925.webp",
+  "real_name": "Park Sang-cheol",
+  "role": "IGL",
+  "slug": "favian",
+  "team_id": "c49c6d13-5a64-4f70-b632-f79d3aaabef9",
+  "updated_at": "2026-12-22T08:30:49.682178+00:00"
  },
  {
   "bio": null,
