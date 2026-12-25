@@ -507,6 +507,24 @@
   "updated_at": "2026-12-03T07:25:49.018495+00:00"
  },
  {
+  "bio": null,
+  "created_at": "2026-12-25T18:23:59.711273+00:00",
+  "full_ign": "SP・SAKURA456",
+  "id": "3165f461-b868-4d72-a9aa-2950a64c3771",
+  "ign": "SAKURA",
+  "kana": "サクラ",
+  "links": {
+   "instagram": "https://www.instagram.com/sp.sakura_"
+  },
+  "nationality": "タイ",
+  "photo_url": "https://dvwwldoorumzdibygdnh.supabase.co/storage/v1/object/public/media/players/2026-12/54796b1b-4cd8-4a5e-a01f-35649aa0c2c5.webp",
+  "real_name": "Sirasak Pradidvaranon",
+  "role": null,
+  "slug": "sakura",
+  "team_id": "7b16ce14-089d-432f-9e74-468a4ea05728",
+  "updated_at": "2026-12-25T18:23:59.711273+00:00"
+ },
+ {
   "bio": "PUBG Mobile Global Open 2024 - MVP\nPUBG Mobile World Cup 2024 - MVP",
   "created_at": "2026-12-02T17:42:55.033113+00:00",
   "full_ign": null,
